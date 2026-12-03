@@ -13,6 +13,8 @@ Nuestra colección actual incluye:
 *   **FG_GraphicDual3** - *Ecualizador gráfico*. EQ de 8 bandas con modo canal y modo bus, respuesta de fase suave y tres tipos de curvas musicales.
 *   **FG_VocalAtelier v2** - *Procesador vocal*. Suite todo en uno: compresor soft-knee, saturación analógica y ambiente (reverb/delay).
 *   **FG_XRayAnalyzerv2** - *Analizador visual*. Herramienta de monitoreo para comparar el espectro de la señal procesada con una referencia.
+*   **[FG_SmartChorder]** - Un plugin MIDI que permite generar acordes a partir de notas presionadas en el controlador.
+*   **[FG_GrooveLabMIDI]** - Un plugin MIDI que genera ritmos de batería en tiempo real que transforma una grilla de referencia rápida en frases vivas con feel humano, swing, ghost notes y fills adaptados a cada sección de la canción. Su salida se asigna a una batería virtual para escuchar las variaciones al instante. Las frases pueden arrastrarse directamente a la pista de la DAW o se exportan como archivo MIDI.
 
 ## 💻 Requisitos
 
